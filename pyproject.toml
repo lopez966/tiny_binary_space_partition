@@ -1,6 +1,6 @@
 [project]
 name = "tiny-binary-space-partition"
-version = "0.1.0"
+version = "0.1.1"
 description = "A small 2D BSP tree for indexing line segments."
 requires-python = ">=3.10"
 dependencies = []
