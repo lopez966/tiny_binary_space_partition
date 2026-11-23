@@ -37,3 +37,10 @@ filter the results.
 - `query_region` accepts bounds in either order and normalises them.
 - `query_point` is a broad-phase test: it returns segments whose axis-aligned bounding
   box contains the point, not necessarily segments that pass through it exactly.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
